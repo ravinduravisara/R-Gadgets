@@ -1,0 +1,12 @@
+# Local development secrets for Wrangler (NEVER commit .dev.vars)
+# Copy this file to .dev.vars and fill in values for local development.
+
+# Random 32+ byte secret used to sign/pepper session tokens
+SESSION_SECRET=change-me-to-a-long-random-local-secret-at-least-32-chars
+
+# Cloudflare Turnstile secret key (leave blank locally to skip Turnstile check in dev)
+# Test key that always passes: 1x0000000000000000000000000000000AA
+TURNSTILE_SECRET_KEY=
+
+# Optional: Initial admin bootstrap password when running seed script
+ADMIN_INIT_PASSWORD=ChangeMe123!
